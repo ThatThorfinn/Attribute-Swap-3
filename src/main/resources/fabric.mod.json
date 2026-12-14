@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "combatswap",
+  "version": "${version}",
+  "name": "Combat Swap",
+  "description": "Auto-swaps to your axe when the enemy shields, and to your Breach mace against armor. Full config menu + keybinds.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.combatswap.CombatSwapClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.1",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
